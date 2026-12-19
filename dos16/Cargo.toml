@@ -1,0 +1,13 @@
+[package]
+name = "dos16"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Standard library for native 16-bit real-mode x86 DOS programs built with rust16"
+
+[workspace]
+
+[features]
+default = ["default-panic"]
+default-panic = []
+alloc = []

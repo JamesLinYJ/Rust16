@@ -1,0 +1,23 @@
+[package]
+name = "mandel16"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Classic ASCII Mandelbrot renderer compiled to native 16-bit 8086 DOS with rust16"
+
+[workspace]
+
+[[bin]]
+name = "mandel16"
+path = "src/main.rs"
+test = false
+
+[dependencies]
+dos16 = { path = "../../../dos16", features = ["alloc"] }
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+panic = "abort"
+opt-level = "s"

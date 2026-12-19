@@ -1,0 +1,23 @@
+[package]
+name = "hybrid16"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Hybrid PM32/RM16, runtime x87 FPU, and multi-tier XMS/EMS/640 KB memory showcase"
+
+[workspace]
+
+[[bin]]
+name = "hybrid16"
+path = "src/main.rs"
+test = false
+
+[dependencies]
+dos16 = { path = "../../../dos16", features = ["alloc"] }
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+panic = "abort"
+opt-level = "s"

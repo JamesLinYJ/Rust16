@@ -1,0 +1,13 @@
+[package]
+name = "alloc_suite"
+version = "0.1.0"
+edition = "2024"
+
+[workspace]
+
+[dependencies]
+dos16 = { path = "../../../dos16", features = ["alloc"] }
+
+[profile.release]
+panic = "abort"
+opt-level = "s"

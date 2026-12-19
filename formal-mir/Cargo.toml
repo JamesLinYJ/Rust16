@@ -1,0 +1,11 @@
+[package]
+name = "rust16-formal-mir"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Exhaustive MIR lowering formal proofs and live end-to-end rustc .OBJ translation validation (Z3 + CVC5)"
+
+[workspace]
+
+[dependencies]
+rust16 = { path = ".." }

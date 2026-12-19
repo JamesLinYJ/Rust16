@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.gif binary
+*.ico binary
+# An empty context line in a unified diff consists of one space.
+backend/rust-src.patch whitespace=-blank-at-eol

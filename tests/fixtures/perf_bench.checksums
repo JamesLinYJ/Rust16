@@ -1,0 +1,4 @@
+sieve16:  checksum=0x00a93b48
+int32:    checksum=0x543dbd0e
+mandel32: checksum=0x00001cf8
+dot64:    checksum=0xc0aeaa0000000000

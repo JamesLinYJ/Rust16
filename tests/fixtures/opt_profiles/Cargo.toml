@@ -1,0 +1,37 @@
+[package]
+name = "levels"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[workspace]
+
+[[bin]]
+name = "levels"
+path = "src/main.rs"
+test = false
+bench = false
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+panic = "abort"
+
+[profile.test]
+opt-level = 1
+
+[profile.bench]
+opt-level = 2
+
+[profile.compact]
+inherits = "release"
+opt-level = "z"
+debug-assertions = true
+overflow-checks = true
+
+[profile.quick]
+inherits = "dev"
+opt-level = 1
+debug-assertions = false
+overflow-checks = false

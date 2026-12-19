@@ -1,0 +1,6 @@
+name = "rust16-formal"
+version = "0.1.0"
+defaultTargets = ["Rust16Formal"]
+
+[[lean_lib]]
+name = "Rust16Formal"

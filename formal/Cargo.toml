@@ -1,0 +1,12 @@
+[package]
+name = "rust16-formal"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Real SMT formal verification suite (Z3 + CVC5) for every component of rust16"
+
+[workspace]
+
+[dependencies]
+rust16 = { path = ".." }
+dos16 = { path = "../dos16", default-features = false }

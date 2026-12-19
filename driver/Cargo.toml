@@ -1,0 +1,17 @@
+[package]
+name = "rust16-driver"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Cross-platform toolchain driver for rust16 (16-bit real-mode x86 DOS)"
+autobins = false
+
+[workspace]
+
+[[bin]]
+name = "cargo-rust16"
+path = "src/main.rs"
+
+[[bin]]
+name = "rust16-rustc"
+path = "src/bin/rust16-rustc.rs"

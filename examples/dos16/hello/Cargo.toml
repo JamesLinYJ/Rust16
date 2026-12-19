@@ -1,0 +1,22 @@
+[package]
+name = "hello"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[workspace]
+
+[[bin]]
+name = "hello"
+path = "src/main.rs"
+test = false
+
+[dependencies]
+dos16 = { path = "../../../dos16" }
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+panic = "abort"
+opt-level = "s"

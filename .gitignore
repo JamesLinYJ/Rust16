@@ -1,0 +1,25 @@
+# Rust and Lean build outputs
+target/
+/dist/
+/lean/.lake/
+/lean/build/
+rustc-ice-*.txt
+
+# Local binaries and emulator output
+/rust16-artwork
+*.[Ee][Xx][Ee]
+*.[Cc][Oo][Mm]
+*.[Oo][Bb][Jj]
+*.[Dd][Ll][Ll]
+*.[Pp][Dd][Bb]
+*.log
+*.pyc
+__pycache__/
+
+# Local settings
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.env
+.env.local

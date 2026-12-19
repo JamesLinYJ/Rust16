@@ -1,0 +1,15 @@
+[package]
+name = "root_cause_breakers"
+version = "0.1.0"
+edition = "2024"
+
+[workspace]
+
+[dependencies]
+dos16 = { path = "../../../dos16", features = ["alloc"] }
+gasm_lib = { path = "gasm_lib" }
+
+[profile.release]
+panic = "abort"
+opt-level = "s"
+overflow-checks = false

@@ -1,0 +1,12 @@
+[package]
+name = "rust16-device"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+[workspace]
+[dependencies]
+rust16 = { path = ".." }
+iced-x86 = { version = "1.21.0", default-features = false, features = ["std", "code_asm"] }
+
+[profile.dev]
+overflow-checks = false
